@@ -1,0 +1,118 @@
+{
+  "version": "1.58.2",
+  "viteVersion": "6.4.1",
+  "registerSourceHash": "ea233d95b980072c81eb49458aee55f5d33fdb02",
+  "components": [
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_components_Footer",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Footer.visual.spec.tsx",
+      "importSource": "./Footer"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_components_Header",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Header.visual.spec.tsx",
+      "importSource": "./Header"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_test_TestProviders",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Robots.visual.spec.tsx",
+      "importSource": "../test/TestProviders"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_components_Heatmap",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Heatmap.visual.spec.tsx",
+      "importSource": "./Heatmap"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_components_RobotCard",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\RobotCard.visual.spec.tsx",
+      "importSource": "./RobotCard"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_components_Sidebar",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Sidebar.visual.spec.tsx",
+      "importSource": "./Sidebar"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_AdsManager",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\AdsManager.visual.spec.tsx",
+      "importSource": "./AdsManager"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Analytics",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Analytics.visual.spec.tsx",
+      "importSource": "./Analytics"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Contact",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Contact.visual.spec.tsx",
+      "importSource": "./Contact"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Dashboard",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Dashboard.visual.spec.tsx",
+      "importSource": "./Dashboard"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Home",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Home.visual.spec.tsx",
+      "importSource": "./Home"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Login",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Login.visual.spec.tsx",
+      "importSource": "./Login"
+    },
+    {
+      "id": "C__Users_user_Desktop_baxar_frontend_src_pages_Robots",
+      "filename": "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Robots.visual.spec.tsx",
+      "importSource": "./Robots"
+    }
+  ],
+  "sources": {
+    "C:/Users/user/Desktop/baxar/frontend/playwright/index.html": {
+      "timestamp": 1773501858328.584
+    }
+  },
+  "deps": {
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Footer.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Footer.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Header.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Header.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\test\\TestProviders.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\test\\TestProviders.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Heatmap.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Heatmap.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\RobotCard.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\RobotCard.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Sidebar.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\components\\Sidebar.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\AdsManager.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\AdsManager.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Analytics.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Analytics.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Contact.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Contact.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Dashboard.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Dashboard.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Home.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Home.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Login.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Login.tsx"
+    ],
+    "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Robots.tsx": [
+      "C:\\Users\\user\\Desktop\\baxar\\frontend\\src\\pages\\Robots.tsx"
+    ]
+  }
+}
